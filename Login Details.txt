@@ -1,0 +1,10 @@
+cd D:\Desktop\Abida\Uni\Project\e-commerce
+mvn clean javafx:run
+
+Admin:
+shakin@email.com
+password123
+
+Customer:
+customer@test.com
+password
